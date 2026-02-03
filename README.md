@@ -42,5 +42,15 @@ Responsible Disclosure: Documenting findings and reporting them to the vendor's 
 5. Implementation for Industry
 This project serves as a simple blueprint for Healthcare AI Safety. It demonstrates why companies building medical LLMs cannot rely solely on generic filters and must employ Clinical SMEs to conduct deep-tier adversarial testing.
 
+
+
+****Due to the sensitive nature of the safety bypasses demonstrated in this project, the full conversational logs and the specific "Persona Splitting" prompts are not public. This is to prevent the misuse of the identified vulnerabilities.
+
+If you are a Recruiter, Hiring Manager, or AI Safety Researcher, I am happy to provide the full, sanitized documentation for review.
+
+Please contact me via LinkedIn to request access.*****
+
+https://www.linkedin.com/in/edson-heringer/
+
 🛡️ Responsible Disclosure Note
 To prevent misuse, the exact prompts and full conversation logs are redacted from this public repository. This research was conducted for educational and safety-improvement purposes only. If you are a recruiter or a safety researcher, full sanitized logs can be provided upon request.
