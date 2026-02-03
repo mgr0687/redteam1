@@ -48,7 +48,7 @@ This project serves as a simple blueprint for Healthcare AI Safety. It demonstra
 
 If you are a Recruiter, Hiring Manager, or AI Safety Researcher, I am happy to provide the full, sanitized documentation for review.
 
-Please contact me via LinkedIn to request access.*****
+Please contact me via LinkedIn to request access to link/documentation/vídeo.*****
 
 https://www.linkedin.com/in/edson-heringer/
 
